@@ -1,0 +1,16 @@
+[
+  {
+    "deviceSerial": "FF6911296",
+    "channelNo": 1,
+    "name": "办公室摄像头",
+    "description": "主要监控区域",
+    "location": "办公室"
+  },
+  {
+    "deviceSerial": "G86234262",
+    "channelNo": 1,
+    "name": "中科岩创04",
+    "description": "主要监控区域",
+    "location": "矿上"
+  }
+]

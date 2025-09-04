@@ -1,0 +1,20 @@
+定时截图 - 默认30秒间隔，可在config.py中调整
+自动重连 - 最多重试5次，10秒重试间隔
+Token刷新 - 每50分钟自动刷新访问令牌
+状态监控 - 每5分钟报告一次状态
+日志记录 - 保存到capture_service.log文件
+图片保存 - 保存到captures目录，按时间戳命名
+服务会持续运行，自动处理所有连接问题和重连逻辑。截图文件会保存在captures/目录中。
+
+
+# 启动截图服务
+python run.py start
+
+# 运行系统诊断
+python run.py test
+
+# 手动截取一张图片
+python run.py capture
+
+# 查看服务状态
+python run.py monitor
